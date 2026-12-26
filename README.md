@@ -20,18 +20,9 @@ Gas network leakage in integrated electricity-gas systems (IEGS) can cause progr
 
 ---
 
-## Repository Contents
-
-| File | Description |
-| :--- | :--- |
-| [`Supplementary_Materials.pdf`](./Supplementary_Materials.pdf) | Complete supplementary document (Appendices A–C) in PDF format *(recommended for online viewing)* |
-| [`Supplementary_Materials.docx`](./Supplementary_Materials.docx) | Editable Microsoft Word source file of the supplementary materials (with OMML equations) |
-
----
-
 ## Overview of Supplementary Materials
 
-This repository serves as **Ref. [26]** in the accepted manuscript and provides the detailed mathematical derivations omitted from the main text due to page limits:
+This repository serves as **Ref. [26]** in the accepted manuscript and provides the detailed mathematical derivations omitted from the main text due to page limits in [`Supplementary_Materials.pdf`](./Supplementary_Materials.pdf):
 
 - **Appendix A — Explicit Expressions of $\mathbf{J}_k(s)$ and $\mathbf{R}_k(s)$**
   Rigorous derivation of the single-pipeline transfer matrix $\mathbf{J}_k(s)$ and the zero-input response vector $\mathbf{R}_k(s)$ in the Laplace domain, establishing the pipeline-level transmission form in **Eq. (8)** of the main text.
@@ -41,43 +32,3 @@ This repository serves as **Ref. [26]** in the accepted manuscript and provides 
 
 - **Appendix C — Proof of Invertibility**
   Proof of the invertibility of $\mathbf{A}(s)$ in the Laplace half-plane $\mathrm{Re}(s) \ge 0$ (including invertibility of the internal elimination block and the grounded nodal operator), justifying the Schur-complement reduction from **Eq. (11)** to **Eq. (12)–(13)** in the main text.
-
----
-
-## Authors & Affiliations
-
-- **Yuan Li**, **Shuai Lu** (Corresponding Author), **Wei Gu**, **Ruizhi Yu**, and **Yijun Xu**
-  School of Electrical Engineering, Southeast University, Nanjing, Jiangsu 210096, China
-- **Shuai Yao**
-  School of Engineering, Cardiff University, Cardiff CF24 3AA, U.K.
-- **Suhan Zhang**
-  Department of Electronic and Electrical Engineering, The University of Sheffield, Sheffield S1 3JD, U.K.; Munich Institute of Integrated Materials, Energy and Process Engineering, Technical University of Munich, 85748 Garching, Germany
-
----
-
-## Citation
-
-If you find this work or the supplementary materials helpful, please cite our paper:
-
-**IEEE Style:**
-> Y. Li, S. Lu, W. Gu, R. Yu, S. Yao, S. Zhang, and Y. Xu, "Local-Measurement-Based Safe Escape Time Prediction for Early Warning of Leakage-Induced Gas-to-Power Cascading Failures," *IEEE Transactions on Smart Grid*, 2026 (accepted for publication).
-
-**BibTeX:**
-```bibtex
-@article{Li2026SET,
-  author  = {Li, Yuan and Lu, Shuai and Gu, Wei and Yu, Ruizhi and Yao, Shuai and Zhang, Suhan and Xu, Yijun},
-  title   = {Local-Measurement-Based Safe Escape Time Prediction for Early Warning of Leakage-Induced Gas-to-Power Cascading Failures},
-  journal = {IEEE Transactions on Smart Grid},
-  year    = {2026},
-  note    = {Accepted for publication, Paper No. TSG-01032-2026}
-}
-```
-
----
-
-## Contact
-
-For questions regarding the paper or supplementary materials, please contact:
-
-- **Yuan Li**: `yuanli_seu@seu.edu.cn`
-- **Shuai Lu** (Corresponding Author): `shuai_lu@seu.edu.cn`
